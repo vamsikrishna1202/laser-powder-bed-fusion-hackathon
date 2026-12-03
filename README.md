@@ -8,6 +8,10 @@ A rapid physical prototype developed for a robotics-and-automation hackathon cha
 
 *Team TARS members with the completed prototype at ASU Devils Invent, sponsored by Honeywell.*
 
+## Video demonstration
+
+**[Watch the LPBF post-processing prototype demonstration on YouTube](https://youtu.be/IsK0LEzZiS8)**
+
 [Watch or download the 34-second bench demonstration](media/videos/lpbf-post-processing-demo-preview.mp4) *(compressed preview; audio removed)*
 
 ## The problem
